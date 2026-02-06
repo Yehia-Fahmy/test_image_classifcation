@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+test_image_classifcation/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Data
+data/
+
+# Model checkpoints
+checkpoints/
+
+# Plots
+plots/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+venv
